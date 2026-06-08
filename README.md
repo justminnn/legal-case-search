@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 세금 판례 검색기 (Tax Case Finder)
 
 A semantic search web application for Korean tax court precedents. Enter a natural-language query and the system retrieves the most relevant cases by meaning—not just keyword matching.

@@ -1,9 +1,39 @@
+# Virtual environments
 .venv/
+.venv
+env/
+venv/
+ENV/
+
+# Python cache
 __pycache__/
+*.py[cod]
+*$py.class
+
+# Data / model artifacts
 *.pkl
 *.npy
 *.bin
 *.csv
 *.xlsx
 *.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Logs / temp
+*.log
 .DS_Store
+tempCodeRunnerFile.py
+
+# IDE
+.vscode/
+.idea/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
